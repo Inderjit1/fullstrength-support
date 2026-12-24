@@ -1,7 +1,169 @@
 {
  "version": 1,
- "generated": "2026-12-05T17:44:05Z",
+ "generated": "2026-12-24T18:24:20Z",
  "stories": [
+  {
+   "id": "spider-man-freak-the-third",
+   "headline": "HE WON'T KILL IT.",
+   "title": "Amazing Spider-Man: Brand New Day - Freak the Third",
+   "hook": "The monster has been shot and burned, and it keeps coming. The only sure way to stop it is the one thing Spider-Man refuses to do, so he builds a plan out of a salvage yard, a crane, and a very specific car.",
+   "issues": "Amazing Spider-Man #558",
+   "year": "2008",
+   "writer": "Bob Gale",
+   "artist": "Barry Kitson",
+   "family": "spider",
+   "published": "2026-12-24T00:00:00Z",
+   "mainVideo": "laXMvphhRa4",
+   "shorts": [
+    {
+     "id": "1LhC4TtiJsg",
+     "title": "He Refused To Kill A Monster That Had Already Killed"
+    },
+    {
+     "id": "IwwLK8iK51A",
+     "title": "Spider-Man Was Told The Only Way To Stop It Was To Kill It"
+    },
+    {
+     "id": "_cWENvoF1sY",
+     "title": "Spider-Man Built A Junkyard Trap For A Monster"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-doctor-octopus-kraven",
+   "headline": "LIVE ON EVERY CHANNEL.",
+   "title": "Ultimate Spider-Man - Live",
+   "hook": "Doctor Octopus has four metal arms and a grudge. Spider-Man has an entire city of cameras watching. And someone else is about to join the hunt.",
+   "issues": "Ultimate Spider-Man #20",
+   "year": "2002",
+   "writer": "Brian Michael Bendis",
+   "artist": "Mark Bagley",
+   "family": "spider",
+   "published": "2026-12-21T12:00:00Z",
+   "mainVideo": "JJvQoe23W4Q",
+   "shorts": [
+    {
+     "id": "DXVHMJ6m7-M",
+     "title": "A Villain With Four Metal Arms Attacked On Live Television"
+    },
+    {
+     "id": "xRUb-kDrrZo",
+     "title": "Every Camera In New York Was Watching Spider-Man"
+    },
+    {
+     "id": "M70H_f1hqks",
+     "title": "Someone Else Was Watching The Fight. He Stepped Into The Light."
+    }
+   ]
+  },
+  {
+   "id": "batman-hush-harley-opera",
+   "headline": "THE AUDIENCE APPLAUDED.",
+   "title": "Batman: Hush - The Opera",
+   "hook": "Harley Quinn crashes a packed night at the Gotham opera with a gun in each hand. By the time Batman is done, the audience is giving it a standing ovation.",
+   "issues": "Batman #613",
+   "year": "2003",
+   "writer": "Jeph Loeb",
+   "artist": "Jim Lee",
+   "family": "bat",
+   "published": "2026-12-17T00:00:00Z",
+   "mainVideo": "_rU3wxvknvA",
+   "shorts": [
+    {
+     "id": "fpPaw2z9jcc",
+     "title": "Catwoman To Batman: Rescue Me Again And I'll Scratch Your Eyes Out"
+    },
+    {
+     "id": "ij7Il0ary_A",
+     "title": "Harley Quinn Hijacked Gotham's Opera. Bruce Wayne Was In The Audience."
+    },
+    {
+     "id": "14m1hNs7BF0",
+     "title": "Gunfire In A Packed Theater. The Audience Gave It A Standing Ovation."
+    }
+   ]
+  },
+  {
+   "id": "eddie-brock-carnage-killing-me",
+   "headline": "KILL SOMEONE, EDDIE.",
+   "title": "Eddie Brock: Carnage - Killing Me, Chapter One",
+   "hook": "Eddie Brock is on a night flight hunting the Hopscotch Killer, with Carnage bonded to him and whispering for blood. To find the killer he lets the symbiote read every passenger's memories. Then he reaches a locked door.",
+   "issues": "Eddie Brock: Carnage #1",
+   "year": "2025",
+   "writer": "Charles Soule",
+   "artist": "Jesús Saiz",
+   "family": "symbiote",
+   "published": "2026-12-14T12:00:00Z",
+   "mainVideo": "hEXoohbCMmY",
+   "shorts": [
+    {
+     "id": "59sHgn8RSYw",
+     "title": "Carnage Whispered \"Kill Someone, Eddie\" Mid-Flight"
+    },
+    {
+     "id": "wqny1u_xg3Y",
+     "title": "Eddie Brock Boarded A Plane To Hunt A Serial Killer"
+    },
+    {
+     "id": "tW-JfqzyPvg",
+     "title": "Carnage Read Every Passenger's Memories. Then He Found A Locked Door."
+    }
+   ]
+  },
+  {
+   "id": "ultimate-kingpin-electro",
+   "headline": "HE HIRED LIGHTNING.",
+   "title": "Ultimate Spider-Man - The Worst Thing",
+   "hook": "The Kingpin is done dealing with Spider-Man himself. So he hires someone who can fire lightning from his hands, and sends him after a teenager in a mask.",
+   "issues": "Ultimate Spider-Man #10",
+   "year": "2001",
+   "writer": "Brian Michael Bendis",
+   "artist": "Mark Bagley",
+   "family": "spider",
+   "published": "2026-12-10T00:00:00Z",
+   "mainVideo": "eXXDjJgiZbY",
+   "shorts": [
+    {
+     "id": "HNcBjI9lqcQ",
+     "title": "The Kingpin Hated One Thing About Spider-Man"
+    },
+    {
+     "id": "DWA5sRaiHhk",
+     "title": "The Kingpin Paid Someone To Electrocute Spider-Man"
+    },
+    {
+     "id": "dTuGm4re-RE",
+     "title": "Spider-Man Walked Into A Room Full Of Lightning"
+    }
+   ]
+  },
+  {
+   "id": "spider-man-snows-in-april-hunters",
+   "headline": "HUNTED IN THE SNOW.",
+   "title": "Amazing Spider-Man: Brand New Day - Sometimes It Snows in April",
+   "hook": "A blizzard buries New York in April, and Doctor Strange appears at Spider-Man's kitchen table with a warning he won't fully explain. Out in the whiteout, armored hunters are stalking an innocent man, and Wolverine has been waiting for them to show up.",
+   "issues": "Amazing Spider-Man #555",
+   "year": "2008",
+   "writer": "Zeb Wells",
+   "artist": "Chris Bachalo",
+   "family": "spider",
+   "published": "2026-12-07T12:00:00Z",
+   "mainVideo": "T6dloG_ywBw",
+   "shorts": [
+    {
+     "id": "qhRwBzmNPWA",
+     "title": "Doctor Strange Appeared At Spider-Man's Kitchen Table"
+    },
+    {
+     "id": "T7s4D-xlIXw",
+     "title": "Armored Hunters Came Out Of The Blizzard With Weapons"
+    },
+    {
+     "id": "zgdSGGLAkbk",
+     "title": "Wolverine Used Spider-Man As Bait"
+    }
+   ]
+  },
   {
    "id": "ultimate-miles-morales-debut",
    "headline": "HE VANISHED.",
@@ -16,16 +178,16 @@
    "mainVideo": "PZdOk8-9gHw",
    "shorts": [
     {
-     "id": "EhnW24EhjEI",
-     "title": "Miles Morales Held His Breath While A Machine Picked His Future"
+     "id": "Ybof9nWpamg",
+     "title": "A Kid In A Hoodie Started To Fade Away"
     },
     {
      "id": "MUNFOBvltqo",
      "title": "Miles Morales Collapsed At His Uncle's Apartment"
     },
     {
-     "id": "Ybof9nWpamg",
-     "title": "A Kid In A Hoodie Started To Fade Away"
+     "id": "EhnW24EhjEI",
+     "title": "Miles Morales Held His Breath While A Machine Picked His Future"
     }
    ]
   },
@@ -47,12 +209,12 @@
      "title": "Poison Ivy Took Control of Superman. Batman Had a Plan."
     },
     {
-     "id": "VUoSt5SxhyI",
-     "title": "Batman Fought Superman With No Powers And One Green Ring"
-    },
-    {
      "id": "0kfNeeo8gPQ",
      "title": "Nothing In Gotham Could Stop Superman. Batman Had One Chance."
+    },
+    {
+     "id": "VUoSt5SxhyI",
+     "title": "Batman Fought Superman With No Powers And One Green Ring"
     }
    ]
   },
@@ -70,16 +232,16 @@
    "mainVideo": "1gObCGzgDls",
    "shorts": [
     {
-     "id": "AIIH9DLffCQ",
-     "title": "A Letter Arrived From Gwen Stacy. She Died Decades Ago."
-    },
-    {
      "id": "oLSw_neX-Bo",
      "title": "Gwen Stacy's Letter Said She Was Afraid Peter Would Hate Her"
     },
     {
      "id": "0UJ26AFV45g",
      "title": "A Stranger Jumped Peter Parker At Gwen Stacy's Grave"
+    },
+    {
+     "id": "AIIH9DLffCQ",
+     "title": "A Letter Arrived From Gwen Stacy. She Died Decades Ago."
     }
    ]
   },
@@ -97,16 +259,16 @@
    "mainVideo": "bV6R4oqwAAc",
    "shorts": [
     {
-     "id": "Ip3kxLVnhrw",
-     "title": "Peter Parker Looked Up His Father's Best Friend's Son"
+     "id": "tb811uBJ2cg",
+     "title": "Eddie Brock Held Up A Flask Of Something Black"
     },
     {
      "id": "vBUJSMTvxWA",
      "title": "He Got A Videotape Of His Dead Parents. It Was Not A Gift."
     },
     {
-     "id": "tb811uBJ2cg",
-     "title": "Eddie Brock Held Up A Flask Of Something Black"
+     "id": "Ip3kxLVnhrw",
+     "title": "Peter Parker Looked Up His Father's Best Friend's Son"
     }
    ]
   },
@@ -124,16 +286,16 @@
    "mainVideo": "ghM6IG_FXbU",
    "shorts": [
     {
+     "id": "TDBAobIJqm0",
+     "title": "The FBI Didn't Care That He Saved The Kid. They Wanted The Money."
+    },
+    {
      "id": "_VZAjH5X_jk",
      "title": "Batman Had 37 Seconds To Save a Kidnapped Kid"
     },
     {
      "id": "NXjvnOox1bc",
      "title": "\"Clark Would Smile. The Boy Doesn't Have Clark. He Has Me.\""
-    },
-    {
-     "id": "TDBAobIJqm0",
-     "title": "The FBI Didn't Care That He Saved The Kid. They Wanted The Money."
     }
    ]
   },
@@ -151,12 +313,12 @@
    "mainVideo": "Am6q6W4dfA8",
    "shorts": [
     {
-     "id": "qPlfmUq-sec",
-     "title": "She Livestreamed Her Crimes. Spider-Man Was Her Co-Star."
-    },
-    {
      "id": "iEy9JkTt-oA",
      "title": "A Hot Dog Cart Took Down Spider-Man"
+    },
+    {
+     "id": "qPlfmUq-sec",
+     "title": "She Livestreamed Her Crimes. Spider-Man Was Her Co-Star."
     },
     {
      "id": "rzyY-JhNVOE",
@@ -501,6 +663,10 @@
    "published": "2026-08-15T23:33:13Z",
    "mainVideo": "gmM8V3aFuwA",
    "shorts": [
+    {
+     "id": "m8wxC00HOU0",
+     "title": "Batman Said 'Consider This a Comeback' and Meant Every Word"
+    },
     {
      "id": "bI6PvedNPGI",
      "title": "Bruce Wayne Was Paralyzed for a Year. He Still Came Back."
@@ -1234,7 +1400,8 @@
    "free": false,
    "stories": [
     "batman-hush-killer-croc-ransom",
-    "batman-hush-superman-kryptonite"
+    "batman-hush-superman-kryptonite",
+    "batman-hush-harley-opera"
    ]
   },
   {
@@ -1243,6 +1410,8 @@
    "blurb": "A younger Peter Parker, then the kid who came after.",
    "free": false,
    "stories": [
+    "ultimate-kingpin-electro",
+    "ultimate-doctor-octopus-kraven",
     "ultimate-venom-debut",
     "death-of-spider-man",
     "ultimate-miles-morales-debut",
@@ -1265,8 +1434,10 @@
     "spider-man-tracer-killings",
     "spider-man-jameson-collapse",
     "spider-man-freak-debut",
+    "spider-man-snows-in-april-hunters",
     "spider-man-blizzard-demon",
     "spider-man-mayan-god-king",
+    "spider-man-freak-the-third",
     "spider-man-screwball-livestream",
     "spider-man-paper-doll"
    ]
@@ -1278,7 +1449,8 @@
    "free": false,
    "stories": [
     "ultimate-venom-debut",
-    "venom-2018"
+    "venom-2018",
+    "eddie-brock-carnage-killing-me"
    ]
   }
  ]
